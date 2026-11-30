@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 34116,
       "digest": "sha256:3e083820f6db048b86a0e0c29f271326fe48ae66db093fd3c98100c0805875d3",
-      "download_count": 26,
+      "download_count": 27,
       "created_at": "2026-05-26T15:38:16Z",
       "updated_at": "2026-05-26T15:38:17Z",
       "browser_download_url": "https://github.com/bgreenwell/doxx/releases/download/v0.1.4/dist-manifest.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6077328,
       "digest": "sha256:05995085f64d8402f5e863eba8d4f7aa710a375d7fec25bd5e2fd9c38a90772a",
-      "download_count": 97,
+      "download_count": 98,
       "created_at": "2026-05-26T15:38:16Z",
       "updated_at": "2026-05-26T15:38:17Z",
       "browser_download_url": "https://github.com/bgreenwell/doxx/releases/download/v0.1.4/doxx-aarch64-apple-darwin-update"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2649748,
       "digest": "sha256:e401be69d0d6bd428d0b850317ed524656472849f50034d4b26f6725e43b8030",
-      "download_count": 140,
+      "download_count": 141,
       "created_at": "2026-05-26T15:38:17Z",
       "updated_at": "2026-05-26T15:38:17Z",
       "browser_download_url": "https://github.com/bgreenwell/doxx/releases/download/v0.1.4/doxx-aarch64-unknown-linux-gnu.tar.xz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 4169728,
       "digest": "sha256:60a594b6f26a7fbb38ed28042cfdd14fb4b24cfce725b4ff43b039f5483a74ec",
-      "download_count": 1246,
+      "download_count": 1267,
       "created_at": "2026-05-26T15:38:18Z",
       "updated_at": "2026-05-26T15:38:18Z",
       "browser_download_url": "https://github.com/bgreenwell/doxx/releases/download/v0.1.4/doxx-x86_64-pc-windows-msvc.msi"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:a78d9a8ce45c81b0d6c2f7526bfc6e2195981e2b74c80f5778a2bcc37b5905b9",
-      "download_count": 84,
+      "download_count": 85,
       "created_at": "2026-05-26T15:38:18Z",
       "updated_at": "2026-05-26T15:38:18Z",
       "browser_download_url": "https://github.com/bgreenwell/doxx/releases/download/v0.1.4/doxx-x86_64-pc-windows-msvc.msi.sha256"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 4049378,
       "digest": "sha256:664e6b5138e3c63d67464c5af59b09d6575ed98c984097c43db924d17f898833",
-      "download_count": 467,
+      "download_count": 469,
       "created_at": "2026-05-26T15:38:18Z",
       "updated_at": "2026-05-26T15:38:19Z",
       "browser_download_url": "https://github.com/bgreenwell/doxx/releases/download/v0.1.4/doxx-x86_64-pc-windows-msvc.zip"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 6912576,
       "digest": "sha256:0a1fae2d4323f45068fcc5d731baf8a544c4cd59de52e6d17479afc97a59d5c4",
-      "download_count": 133,
+      "download_count": 134,
       "created_at": "2026-05-26T15:38:19Z",
       "updated_at": "2026-05-26T15:38:19Z",
       "browser_download_url": "https://github.com/bgreenwell/doxx/releases/download/v0.1.4/doxx-x86_64-unknown-linux-gnu-update"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 2940480,
       "digest": "sha256:ebac222bfe04ac3a776277c0fc9dd40f8564070bf020330f593ee77ac2b426e0",
-      "download_count": 917,
+      "download_count": 922,
       "created_at": "2026-05-26T15:38:19Z",
       "updated_at": "2026-05-26T15:38:19Z",
       "browser_download_url": "https://github.com/bgreenwell/doxx/releases/download/v0.1.4/doxx-x86_64-unknown-linux-gnu.tar.xz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 3073176,
       "digest": "sha256:bd03ae75c333211d1b6f9085834010b7d3ffed60a13915291a76b667c62f2e85",
-      "download_count": 446,
+      "download_count": 449,
       "created_at": "2026-05-26T15:38:19Z",
       "updated_at": "2026-05-26T15:38:20Z",
       "browser_download_url": "https://github.com/bgreenwell/doxx/releases/download/v0.1.4/doxx-x86_64-unknown-linux-musl.tar.xz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:b364aeeaea81848b51b4d3a58ff493f5f7eda486c1dd029fd8e91f8233ee2544",
-      "download_count": 94,
+      "download_count": 96,
       "created_at": "2026-05-26T15:38:19Z",
       "updated_at": "2026-05-26T15:38:20Z",
       "browser_download_url": "https://github.com/bgreenwell/doxx/releases/download/v0.1.4/doxx-x86_64-unknown-linux-musl.tar.xz.sha256"
