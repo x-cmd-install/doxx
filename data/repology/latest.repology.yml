@@ -1,3 +1,25 @@
+- repo: nix_stable_25_11
+  srcname: doxx
+  visiblename: doxx
+  version: 0.1.2
+  origversion: null
+  status: outdated
+  summary: Terminal document viewer for .docx files
+  maintainers:
+    - yiyu@yiyuzhou.io
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: doxx
+  binname: doxx
+  visiblename: doxx
+  version: 0.1.4
+  origversion: 0.1.4-1
+  status: newest
+  summary: A terminal-native document viewer for Word files
+  licenses:
+    - MIT
 - repo: manjaro_unstable
   subrepo: extra
   srcname: doxx
@@ -7,6 +29,17 @@
   origversion: 0.1.4-1
   status: newest
   summary: A terminal-native document viewer for Word files
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: doxx
+  visiblename: doxx
+  version: 0-unstable-2025-08-18
+  origversion: null
+  status: outdated
+  summary: Terminal document viewer for .docx files
+  maintainers:
+    - yiyuzhou19@gmail.com
   licenses:
     - MIT
 - repo: arch
@@ -49,7 +82,7 @@
   binname: doxx
   visiblename: textproc/doxx
   version: 0.1.1
-  origversion: 0.1.1_12
+  origversion: 0.1.1_13
   status: outdated
   summary: Docx files in your terminal
   maintainers:
@@ -81,29 +114,7 @@
   summary: A terminal-native document viewer for Word files
   licenses:
     - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: doxx
-  binname: doxx
-  visiblename: doxx
-  version: 0.1.4
-  origversion: 0.1.4-1
-  status: newest
-  summary: A terminal-native document viewer for Word files
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: doxx
-  visiblename: doxx
-  version: 0-unstable-2025-08-18
-  origversion: null
-  status: outdated
-  summary: Terminal document viewer for .docx files
-  maintainers:
-    - yiyuzhou19@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: doxx
   visiblename: doxx
   version: 0.1.2
@@ -114,12 +125,12 @@
     - yiyu@yiyuzhou.io
   licenses:
     - MIT
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: doxx
   visiblename: doxx
-  version: 0.1.2
+  version: 0.1.4
   origversion: null
-  status: outdated
+  status: newest
   summary: Terminal document viewer for .docx files
   maintainers:
     - yiyu@yiyuzhou.io
@@ -145,24 +156,13 @@
     - doxx-debugsource
   visiblename: doxx
   version: 0.1.4
-  origversion: 0.1.4-1.4
+  origversion: 0.1.4-1.5
   status: newest
   summary: Terminal document viewer for .docx files
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: doxx
-  binname: doxx
-  visiblename: doxx
-  version: 0.1.4
-  origversion: 0.1.4-1
-  status: newest
-  summary: A terminal-native document viewer for Word files
-  licenses:
-    - MIT
 - repo: pkgsrc_2026_2
   srcname: textproc/doxx
   binname: doxx
